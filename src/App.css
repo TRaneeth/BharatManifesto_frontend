@@ -1,0 +1,262 @@
+/* 🌍 Global */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  color: #222;
+
+  /* 🇮🇳 Soft Tiranga Background */
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 153, 51, 0.12),
+    rgba(255, 255, 255, 0.95),
+    rgba(19, 136, 8, 0.10)
+  );
+
+  min-height: 100vh;
+}
+
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ✅ Navbar */
+.navbar {
+  background: #1e2a3a;
+  padding: 15px 30px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  font-size: 14px;
+  color: white;
+  opacity: 0.85;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+}
+
+/* ✅ Layout */
+.container {
+  width: 92%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 0;
+}
+
+/* ✅ Hero Section */
+.hero {
+  text-align: center;
+  padding: 55px 25px;
+  border-radius: 18px;
+  background: linear-gradient(to right, #ffffff, #eef3ff);
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.08);
+  border-top: 6px solid #ff9933;
+  border-bottom: 6px solid #138808;
+}
+
+.hero h1 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #555;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.5;
+}
+
+.dropdown {
+  margin-top: 25px;
+  padding: 12px;
+  width: 280px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dropdown:hover {
+  border-color: #2980b9;
+}
+
+/* ✅ Section Title */
+.section-title {
+  margin-top: 45px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+  border-left: 5px solid #000080;
+  padding-left: 10px;
+}
+
+/* ✅ Party Grid */
+.party-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+/* ✅ Party Card */
+.party-card {
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.25s;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.party-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 22px rgba(0, 0, 0, 0.14);
+}
+
+.party-logo {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 2px solid #eee;
+  margin-bottom: 15px;
+}
+
+.party-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ✅ Buttons */
+.btn {
+  margin-top: 14px;
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+.btn:hover {
+  background: #1e4fd6;
+}
+
+/* ✅ Manifesto Box */
+.manifesto-box {
+  margin-top: 45px;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.manifesto-box h2 {
+  margin-bottom: 18px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.manifesto-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9ff;
+  padding: 14px 16px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: 0.2s;
+}
+
+.manifesto-item:hover {
+  background: #eef3ff;
+}
+
+/* ✅ Empty Message */
+.empty-message {
+  margin-top: 30px;
+  padding: 18px;
+  background: #fff8e6;
+  border-left: 6px solid #ff9800;
+  border-radius: 12px;
+  font-size: 15px;
+  text-align: center;
+  color: #333;
+}
+
+/* ✅ Admin Panel */
+.admin-box {
+  background: white;
+  padding: 28px;
+  margin-top: 25px;
+  border-radius: 18px;
+  box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+}
+
+.admin-box h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.admin-box input,
+.admin-box select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+.admin-box input:focus,
+.admin-box select:focus {
+  border-color: #2563eb;
+}
+
+/* ✅ Mobile Responsive */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .dropdown {
+    width: 100%;
+  }
+
+  .manifesto-item {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
